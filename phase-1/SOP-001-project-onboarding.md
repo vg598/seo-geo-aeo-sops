@@ -7,10 +7,10 @@
 | SOP ID | SOP-001 |
 | SOP Name | Client Project Onboarding |
 | Department | Client Management |
-| Process Owner | CR Manager |
+| Process Owner | Customer Experience Manager (CEM) |
 | Primary Execution Owner | Account Manager (POC) |
 | Supporting Department | Sales Team |
-| Version | 1.0 |
+| Version | 1.1 |
 | Status | Active |
 
 ## 2. Objective
@@ -27,19 +27,20 @@ The process begins once a new client is confirmed by the Sales Team and ends whe
 
 **Sales Team**
 - Initiates the client onboarding process after closing the deal.
-- Coordinates with the CR Manager for Account Manager (POC) assignment.
+- Coordinates with the Customer Experience Manager (CEM) for Account Manager (POC) assignment.
 - Participates in the welcome communication and initial onboarding call.
 - Facilitates the initial setup of client communication channels.
 
 **Account Manager (POC)**
 - Acts as the primary point of contact for the client.
 - Introduces themselves to the client.
+- Schedules the client onboarding call.
 - Verifies website infrastructure and required platform access.
 - Prepares the client onboarding questionnaire.
 - Prepares the onboarding call agenda.
 - Documents client requirements and pending actions.
 
-**CR Manager**
+**Customer Experience Manager (CEM)**
 - Coordinates Account Manager (POC) assignment with the Sales Team.
 - Participates in welcome communication and client introduction.
 - Oversees the onboarding process.
@@ -51,7 +52,7 @@ The process begins once a new client is confirmed by the Sales Team and ends whe
 The client onboarding process follows these stages:
 
 1. Assign Account Manager (POC).
-2. Send Welcome and Onboarding Email.
+2. Send Welcome and Onboarding Emails.
 3. Set Up Client Communication Channels.
 4. Schedule the Client Onboarding Call.
 5. Check Website Infrastructure and Platform Access.
@@ -64,11 +65,11 @@ The client onboarding process follows these stages:
 ### Step 1: Assign Account Manager (POC)
 
 **Primary Responsibility:** Sales Team  
-**Supporting Role:** CR Manager
+**Supporting Role:** Customer Experience Manager (CEM)
 
 **Procedure:**
 - Review the newly confirmed client account.
-- Coordinate with the CR Manager to identify a suitable Account Manager (POC).
+- Coordinate with the Customer Experience Manager (CEM) to identify a suitable Account Manager (POC).
 - Assign the Account Manager based on project requirements, workload, and relevant experience.
 - Share the necessary client and project information with the assigned Account Manager.
 
@@ -76,35 +77,53 @@ The client onboarding process follows these stages:
 - Account Manager (POC) assigned.
 - Client information and project details shared internally.
 
-### Step 2: Send Welcome and Onboarding Email
+### Step 2: Send Welcome and Onboarding Emails
 
 **Primary Responsibility:** Sales Team  
-**Supporting Roles:** Account Manager (POC) and CR Manager
+**Supporting Roles:** Account Manager (POC) and Customer Experience Manager (CEM)
 
 **Procedure:**
-- Prepare and send a welcome email to the client.
+
+Three emails are sent to the client on the **same day**, in **one email thread**, all within **30 minutes**.
+
+**2.1 Welcome and Team Introduction Email** (sent by Sales Team)
+- Prepare and send a welcome email to the client. CC the Account Manager (POC) and Customer Experience Manager (CEM).
 - Introduce the assigned Account Manager (POC).
-- Introduce the CR Manager, where applicable.
+- Introduce the Customer Experience Manager (CEM), where applicable.
 - Briefly explain the upcoming onboarding activities.
 - Share the next steps and expected communication process.
+- State the campaign start date. This is the date the client is onboarded, and it is used for billing.
+
+**2.2 Account Manager Introduction Email** (sent by Account Manager (POC), Reply All on Email 2.1)
+- Introduce yourself and the service you will manage.
+- Confirm that the client's details and requirements have been received.
+- Tell the client when the questionnaire will be sent (see Step 6).
+- Ask the client for a few time slots for the onboarding call (see Step 4).
+
+**2.3 Customer Experience Manager Introduction Email** (sent by Customer Experience Manager (CEM), Reply All after Email 2.2)
+- Introduce yourself as the client's Customer Experience Manager (CEM).
+- Explain that the Account Manager (POC) leads the campaign and is the primary point of contact, while the CEM oversees the overall engagement.
+- Invite the client to reach out if they need any assistance.
 
 **Resource:** [SOP-001.1 – Onboarding Email Templates](resources/SOP-001.1-onboarding-email-templates.md)
 
 **Expected Output:**
-- Welcome email successfully sent.
-- Client informed about the assigned point of contact and onboarding process.
+- All three emails sent on the same day, within 30 minutes.
+- Client informed about the assigned point of contact, the Customer Experience Manager (CEM) and the onboarding process.
+- Campaign start date (billing start date) shared with the client.
+- Client asked for onboarding call time slots.
 
 ### Step 3: Set Up Client Communication Channels
 
 **Primary Responsibility:** Sales Team  
-**Supporting Roles:** Account Manager (POC) and CR Manager
+**Supporting Roles:** Account Manager (POC) and Customer Experience Manager (CEM)
 
 **Procedure:**
 - Create a dedicated WhatsApp group for client communication.
 - Set up a dedicated Basecamp project for collaboration and task management.
 - Add the relevant client representatives and internal team members.
 - Ensure the client has access to Basecamp.
-- Post an introduction message in the WhatsApp group from the Account Manager (POC) and CR Manager.
+- Post an introduction message in the WhatsApp group from the Account Manager (POC) and Customer Experience Manager (CEM).
 - Explain the purpose of each communication channel.
 
 **Expected Output:**
@@ -114,19 +133,19 @@ The client onboarding process follows these stages:
 
 ### Step 4: Schedule the Client Onboarding Call
 
-**Primary Responsibility:** Sales Team  
-**Supporting Roles:** Account Manager (POC) and CR Manager
+**Primary Responsibility:** Account Manager (POC)  
+**Supporting Roles:** Sales Team and Customer Experience Manager (CEM)
 
 **Procedure:**
-- Coordinate with the client to identify a suitable date and time.
-- Confirm the availability of the Sales Team, Account Manager (POC), and CR Manager.
+- Coordinate with the client to identify a suitable date and time, using the time slots the client shares in reply to the Account Manager Introduction Email (Step 2.2).
+- Confirm the availability of the Sales Team, Account Manager (POC), and Customer Experience Manager (CEM).
 - Schedule the onboarding call.
 - Share the meeting invitation and joining details with all attendees.
 
 **Required Attendees:**
 - Sales Team Representative
 - Account Manager (POC)
-- CR Manager
+- Customer Experience Manager (CEM)
 - Client Representative(s)
 
 **Expected Output:**
@@ -187,7 +206,7 @@ For each platform:
 ### Step 7: Prepare Onboarding Call Agenda
 
 **Primary Responsibility:** Account Manager (POC)  
-**Supporting Role:** CR Manager
+**Supporting Role:** Customer Experience Manager (CEM)
 
 **Procedure:**
 
@@ -201,7 +220,7 @@ Prepare the onboarding call agenda using the following information:
 - Client expectations, priorities, and additional requirements.
 - Next steps and immediate action items.
 
-Review the agenda with the CR Manager before the call.
+Review the agenda with the Customer Experience Manager (CEM) before the call.
 
 **Expected Output:**
 - Structured onboarding call agenda prepared.
@@ -210,7 +229,7 @@ Review the agenda with the CR Manager before the call.
 ### Step 8: Conduct the Client Onboarding Call
 
 **Primary Responsibility:** Account Manager (POC)  
-**Supporting Roles:** Sales Team and CR Manager
+**Supporting Roles:** Sales Team and Customer Experience Manager (CEM)
 
 **Procedure:**
 - Introduce the team and confirm the primary communication point of contact.
@@ -233,7 +252,7 @@ Review the agenda with the CR Manager before the call.
 The following records must be maintained for every client:
 
 1. Account Manager (POC) assignment confirmation.
-2. Welcome and onboarding email.
+2. Welcome and onboarding emails (all three emails from Step 2).
 3. WhatsApp group and Basecamp project links.
 4. Website infrastructure and access verification checklist.
 5. Completed or pending client onboarding questionnaire.
@@ -246,10 +265,10 @@ All client-specific records should be maintained in the respective Basecamp proj
 
 ## 8. Quality Control
 
-The CR Manager must verify that:
+The Customer Experience Manager (CEM) must verify that:
 
 - An Account Manager (POC) has been assigned.
-- The welcome email has been sent.
+- All three welcome and introduction emails have been sent on the same day, within 30 minutes.
 - Communication channels are established.
 - The client has received the necessary Basecamp access.
 - Website infrastructure and platform access have been reviewed.
@@ -269,7 +288,7 @@ The Client Project Onboarding process is considered complete when:
 - The onboarding call has been completed.
 - All immediate next steps have been assigned to the respective team members.
 
-The Account Manager (POC) must communicate onboarding completion to the CR Manager before moving the project into the next operational stage.
+The Account Manager (POC) must communicate onboarding completion to the Customer Experience Manager (CEM) before moving the project into the next operational stage.
 
 ## 10. Related Resources
 
