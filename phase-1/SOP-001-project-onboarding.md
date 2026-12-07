@@ -88,6 +88,8 @@ The client onboarding process follows these stages:
 - Briefly explain the upcoming onboarding activities.
 - Share the next steps and expected communication process.
 
+**Resource:** [SOP-001.1 – Onboarding Email Templates](resources/SOP-001.1-onboarding-email-templates.md)
+
 **Expected Output:**
 - Welcome email successfully sent.
 - Client informed about the assigned point of contact and onboarding process.
@@ -138,6 +140,8 @@ The client onboarding process follows these stages:
 **Procedure:**
 
 Review the client's website infrastructure and verify access to all relevant platforms.
+
+**Resource:** [SOP-001.2 – Website and SOW Overview Checklist](resources/SOP-001.2-website-and-sow-overview-checklist.md)
 
 **Access Verification Checklist:**
 
@@ -266,3 +270,10 @@ The Client Project Onboarding process is considered complete when:
 - All immediate next steps have been assigned to the respective team members.
 
 The Account Manager (POC) must communicate onboarding completion to the CR Manager before moving the project into the next operational stage.
+
+## 10. Related Resources
+
+| Resource ID | Resource | Used In |
+|---|---|---|
+| SOP-001.1 | [Onboarding Email Templates](resources/SOP-001.1-onboarding-email-templates.md) | Step 2 |
+| SOP-001.2 | [Website and SOW Overview Checklist](resources/SOP-001.2-website-and-sow-overview-checklist.md) | Step 5 |
