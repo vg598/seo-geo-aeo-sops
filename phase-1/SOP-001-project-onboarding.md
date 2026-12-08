@@ -10,7 +10,7 @@
 | Process Owner | Customer Experience Manager (CEM) |
 | Primary Execution Owner | Account Manager (POC) |
 | Supporting Department | Sales Team |
-| Version | 1.1 |
+| Version | 1.2 |
 | Status | Active |
 
 ## 2. Objective
@@ -30,11 +30,14 @@ The process begins once a new client is confirmed by the Sales Team and ends whe
 - Coordinates with the Customer Experience Manager (CEM) for Account Manager (POC) assignment.
 - Participates in the welcome communication and initial onboarding call.
 - Facilitates the initial setup of client communication channels.
+- Shares the SOW with the Account Manager (POC) by email.
+- Clarifies SOW gaps raised by the Account Manager (POC).
 
 **Account Manager (POC)**
 - Acts as the primary point of contact for the client.
 - Introduces themselves to the client.
 - Schedules the client onboarding call.
+- Reviews the SOW and discusses any gaps with the Sales Team.
 - Verifies website infrastructure and required platform access.
 - Prepares the client onboarding questionnaire.
 - Prepares the onboarding call agenda.
@@ -44,6 +47,7 @@ The process begins once a new client is confirmed by the Sales Team and ends whe
 - Coordinates Account Manager (POC) assignment with the Sales Team.
 - Participates in welcome communication and client introduction.
 - Oversees the onboarding process.
+- Resolves SOW gaps escalated by the Account Manager (POC).
 - Attends the initial onboarding call.
 - Reviews onboarding progress and ensures required activities are completed.
 
@@ -55,7 +59,7 @@ The client onboarding process follows these stages:
 2. Send Welcome and Onboarding Emails.
 3. Set Up Client Communication Channels.
 4. Schedule the Client Onboarding Call.
-5. Check Website Infrastructure and Platform Access.
+5. Review SOW, Website Infrastructure and Platform Access.
 6. Prepare Client Onboarding Questionnaire.
 7. Prepare Onboarding Call Agenda.
 8. Conduct the Client Onboarding Call and Document Requirements.
@@ -152,15 +156,22 @@ Three emails are sent to the client on the **same day**, in **one email thread**
 - Onboarding call scheduled.
 - Calendar invitation shared with all attendees.
 
-### Step 5: Check Website Infrastructure and Platform Access
+### Step 5: Review SOW, Website Infrastructure and Platform Access
 
-**Primary Responsibility:** Account Manager (POC)
+**Primary Responsibility:** Account Manager (POC)  
+**Supporting Role:** Sales Team
+
+**Resource:** [SOP-001.2 – Website and SOW Overview Checklist](resources/SOP-001.2-website-and-sow-overview-checklist.md)
 
 **Procedure:**
 
-Review the client's website infrastructure and verify access to all relevant platforms.
+**5.1 Review the SOW**
+- The Sales Team shares the SOW with the Account Manager (POC) by email.
+- Review the SOW thoroughly. Identify anything missing, pending or unclear, such as deliverables, target markets, client responsibilities or limitations.
 
-**Resource:** [SOP-001.2 – Website and SOW Overview Checklist](resources/SOP-001.2-website-and-sow-overview-checklist.md)
+**5.2 Review Website Infrastructure and Platform Access**
+
+Review the client's website infrastructure and verify access to all relevant platforms.
 
 **Access Verification Checklist:**
 
@@ -180,11 +191,21 @@ For each platform:
 - Identify missing access, permission issues, or technical limitations.
 - Document pending requirements for follow-up.
 
+**5.3 Discuss Gaps with the Sales Team**
+- Record every missing, pending or unclear item in the Gap Log (SOP-001.2, Part D).
+- Discuss the Gap Log with the Sales Team in a 15–30 minute meeting in the conference room, before the onboarding call.
+- Record the Sales Team's decisions and the agreed next actions.
+- Do not raise scope questions or limitations with the client until they have been discussed with the Sales Team.
+- If a gap affects deliverables, timelines or scope and cannot be resolved with the Sales Team, escalate it to the Customer Experience Manager (CEM).
+
 **Expected Output:**
+- SOW reviewed and gaps identified.
 - Website infrastructure reviewed.
 - Access verification checklist updated.
 - Missing permissions and technical issues documented.
 - Pending access requirements identified.
+- Gap Log discussed with the Sales Team and decisions recorded.
+- Unresolved gaps escalated to the Customer Experience Manager (CEM).
 
 ### Step 6: Prepare Client Onboarding Questionnaire
 
@@ -254,7 +275,7 @@ The following records must be maintained for every client:
 1. Account Manager (POC) assignment confirmation.
 2. Welcome and onboarding emails (all three emails from Step 2).
 3. WhatsApp group and Basecamp project links.
-4. Website infrastructure and access verification checklist.
+4. Website and SOW overview checklist, including the Gap Log (SOP-001.2).
 5. Completed or pending client onboarding questionnaire.
 6. Onboarding call agenda.
 7. Onboarding call notes and action items.
@@ -271,6 +292,7 @@ The Customer Experience Manager (CEM) must verify that:
 - All three welcome and introduction emails have been sent on the same day, within 30 minutes.
 - Communication channels are established.
 - The client has received the necessary Basecamp access.
+- The SOW has been reviewed and any gaps discussed with the Sales Team.
 - Website infrastructure and platform access have been reviewed.
 - The client questionnaire has been prepared and shared.
 - The onboarding call has been conducted.
